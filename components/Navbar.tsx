@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { portfolio } from "@/data/portfolio";
-import { PixelLogo } from "./PixelLogo";
+import Logo from "./pictures/Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 export function Navbar() {
@@ -68,8 +68,8 @@ export function Navbar() {
           href="/"
           className="group inline-flex items-center gap-2.5 text-sm font-bold tracking-tight text-[var(--text-primary)] sm:text-base"
         >
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--bg-elevated)] border border-[var(--border)] text-[var(--accent)] transition-transform group-hover:scale-105">
-            <PixelLogo className="h-4 w-4" />
+          <span className="inline-flex shrink-0 transition-transform group-hover:scale-105">
+            <Logo size={34} />
           </span>
           <span>{portfolio.nav.logo}</span>
         </Link>

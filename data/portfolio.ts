@@ -573,7 +573,7 @@ export const portfolio: PortfolioData = {
     heading: "Building in real product teams.",
     items: [
       {
-        role: "Software Developer Intern",
+        role: "Developer",
         company: "Zenvlo",
         summary:
           "Contributing to the development and improvement of a CRM product.",

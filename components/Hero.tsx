@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowDownRight, ArrowRight, ArrowUpRight } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import { portfolio } from "@/data/portfolio";
-import { PixelLogo } from "./PixelLogo";
+import Logo from "./pictures/Logo";
 
 export function Hero() {
   const prefersReducedMotion = useReducedMotion();
@@ -123,8 +123,8 @@ export function Hero() {
           >
             <div>
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-                <div className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-elevated)]/80 px-3.5 py-1 font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--text-secondary)]">
-                  <PixelLogo className="h-3 w-3 text-[var(--accent)]" />
+                <div className="inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-elevated)]/80 py-1 pl-1.5 pr-3.5 font-mono text-[11px] uppercase tracking-[0.16em] text-[var(--text-secondary)]">
+                  <Logo size={20} />
                   <span>Portfolio · 2026</span>
                 </div>
                 <span className="font-mono text-xs text-[var(--telemetry)]">

@@ -3,7 +3,7 @@
 import { ArrowUp, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "./BrandIcons";
 import { portfolio } from "@/data/portfolio";
-import { PixelLogo } from "./PixelLogo";
+import Logo from "./pictures/Logo";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -16,8 +16,8 @@ export function Footer() {
     <footer className="border-t border-[var(--border)] bg-[var(--bg-elevated)]/60 py-10">
       <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-6 px-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
         <div className="flex flex-col gap-1.5">
-          <div className="flex items-center gap-2 text-sm font-bold text-[var(--text-primary)]">
-            <PixelLogo className="h-4 w-4 text-[var(--accent)]" />
+          <div className="flex items-center gap-2.5 text-sm font-bold text-[var(--text-primary)]">
+            <Logo size={28} />
             <span>{portfolio.site.copyrightOwner}</span>
           </div>
           <p className="font-mono text-xs text-[var(--text-secondary)]">
