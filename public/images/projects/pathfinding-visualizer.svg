@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E0B14"/>
+      <stop offset="55%" stop-color="#2B1B12"/>
+      <stop offset="100%" stop-color="#0B090E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#F2D04E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F2D04E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" stroke="#F5F2EC" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <path d="M0 587 C 360 533, 720 767, 1120 553 C 1340 250, 1480 420, 1600 320" stroke="#F2D04E" stroke-opacity="0.7" stroke-width="2.5"/>
+  <path d="M0 647 C 380 593, 740 817, 1140 613 C 1360 310, 1490 480, 1600 390" stroke="#FF5526" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="1147" cy="351" r="140" stroke="#F2D04E" stroke-opacity="0.28" stroke-width="1.5"/>
+  <circle cx="1147" cy="351" r="6" fill="#F2D04E"/>
+  <rect x="88" y="88" width="160" height="44" rx="22" stroke="#F5F2EC" stroke-opacity="0.22" fill="#0B090E" fill-opacity="0.45"/>
+  <text x="168" y="116" text-anchor="middle" fill="#F5F2EC" fill-opacity="0.82" font-family="monospace" font-size="18" letter-spacing="3">PRJ // 10</text>
+  <text x="88" y="876" fill="#F5F2EC" fill-opacity="0.92" font-family="sans-serif" font-weight="700" font-size="52" letter-spacing="1">PATHFINDING VISUALIZER</text>
+  <text x="88" y="920" fill="#B0A8BA" font-family="monospace" font-size="18" letter-spacing="2">TODO: DROP SCREENSHOT IN /PUBLIC/IMAGES/PROJECTS</text>
+</svg>

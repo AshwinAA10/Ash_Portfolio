@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f4f1ea;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #eae5db;
+  --hero-glow: rgba(140, 29, 78, 0.14);
+  --hero-glow-secondary: rgba(217, 62, 20, 0.1);
+  --border: rgba(20, 16, 24, 0.12);
+  --border-strong: rgba(20, 16, 24, 0.24);
+  --text-primary: #141018;
+  --text-secondary: #544d5e;
+  --text-muted: #6c6478;
+  --accent: #d93e14;
+  --accent-hover: #be330e;
+  --accent-contrast: #ffffff;
+  --highlight: #8c1d4e;
+  --telemetry: #0f766e;
+  --band-bg: #141018;
+  --band-text: #f5f2ec;
+  --band-muted: #b0a8ba;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0b090e;
+  --bg-elevated: #14111a;
+  --bg-subtle: #1c1724;
+  --hero-glow: rgba(140, 29, 78, 0.42);
+  --hero-glow-secondary: rgba(255, 85, 38, 0.16);
+  --border: rgba(245, 242, 236, 0.11);
+  --border-strong: rgba(245, 242, 236, 0.24);
+  --text-primary: #f5f2ec;
+  --text-secondary: #b0a8ba;
+  --text-muted: #8b8297;
+  --accent: #ff5526;
+  --accent-hover: #ff6c42;
+  --accent-contrast: #120d14;
+  --highlight: #f2d04e;
+  --telemetry: #47e5b8;
+  --band-bg: #f4f1ea;
+  --band-text: #141018;
+  --band-muted: #544d5e;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-barlow-condensed), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Signature notched/chamfered corner inspired by the Yelena reference */
+.card-notched {
+  clip-path: polygon(
+    0 18px,
+    18px 0,
+    100% 0,
+    100% calc(100% - 28px),
+    calc(100% - 28px) 100%,
+    0 100%
+  );
+}
+
+/* Subtle editorial noise / grid overlay */
+.editorial-grid {
+  background-image: linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Accessible focus indicator */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+}
